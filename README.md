@@ -1,5 +1,10 @@
 # excel2json
 
+# excel 文件表头固定格式 
+  第一行 : 字段名称
+  第二行 : 字段类型
+  第三行 : 字段说明
+
 详细帮助文档请见：[https://neil3d.github.io/coding/excel2json.html](https://neil3d.github.io/coding/excel2json.html)
 
 ## 命令行参数
@@ -14,10 +19,8 @@
 * -s 序列化时强制带上sheet name，即使只有一个sheet
 * -exclude_prefix： 导出时，排除掉包含指定前缀的表单和列，例如：-exclude_prefix #
 * -cell_json：自动识别单元格中的Json对象和Json数组，Default：false
+* -g -golang 指定输出的golang文件路径.
+* -t -typedef 指定输出的枚举文件路径. Default：_TypeDef
 
-
-![Excel](./Docs/excel.png)  
-![GUI](./Docs/gui.png)  
-![CMd](./Docs/cmd.png)  
-
+# 枚举定义在 _TypeDef 文件中, 每个sheet 定义一种枚举
 
