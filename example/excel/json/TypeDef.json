@@ -1,0 +1,36 @@
+{
+  "JobType": [
+    {
+      "TypeName": "zhanshi",
+      "TypeValue": 1,
+      "Desc": "战士"
+    },
+    {
+      "TypeName": "fashi ",
+      "TypeValue": 2,
+      "Desc": "猎人"
+    },
+    {
+      "TypeName": "lieren",
+      "TypeValue": 3,
+      "Desc": "法师"
+    }
+  ],
+  "ItemType": [
+    {
+      "TypeName": "jinbi",
+      "TypeValue": 1,
+      "Desc": "金币"
+    },
+    {
+      "TypeName": "jingyan",
+      "TypeValue": 2,
+      "Desc": "经验"
+    },
+    {
+      "TypeName": "zuanshi",
+      "TypeValue": 3,
+      "Desc": "钻石"
+    }
+  ]
+}
