@@ -167,10 +167,11 @@ namespace excel2json
             //-- 生成GO定义文件
             if (options.GOharpPath != null && options.GOharpPath.Length > 0)
             {
-                //Console.WriteLine("Generate GO define file...{0}", excelName);
 
+                Console.WriteLine("Generate GO define file...{0}  --- {1}", excelName, options.TypeDefFile);
                 if (excelName == options.TypeDefFile)
                 {
+                    
                     GOTypeDefineGenerator generator = new GOTypeDefineGenerator(excelName, excel, options.ExcludePrefix,header);
                     generator.SaveToFile(options.GOharpPath, cd);
                 }

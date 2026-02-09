@@ -20,7 +20,7 @@ namespace excel2json
                 this.Lowcase = false;
                 this.ExportArray = false;
                 this.ForceSheetName = false;
-                this.TypeDefFile = "_TypeDef";
+                this.TypeDefFile = "TypeDef";
             }
 
             [Option('e', "excel", Required = true, HelpText = "input excel file path.")]
